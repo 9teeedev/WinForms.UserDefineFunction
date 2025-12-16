@@ -14,5 +14,39 @@ namespace WinForms.UserDefineFunction
         {
             InitializeComponent();
         }
+
+        private void button1_Click(object sender, EventArgs e)
+        {
+            string letter = (string)textBox1.Text;
+            int size = int.Parse(textBox2.Text);
+            if (radioButton1.Checked)
+            {
+                textBox3.Text = LetterTriangle1(letter, size);
+            }
+            else if (radioButton2.Checked)
+            {
+                textBox3.Text = LetterTriangle2(letter);
+            }
+            else if (radioButton3.Checked)
+            {
+                textBox3.Text = LetterTriangle3(letter, size, out string result);
+            }
+        }
+        private string LetterTriangle1(string letter, int size)
+        {
+            return "";
+        }
+        private string LetterTriangle2(string letter, int size = 5)
+        {
+            throw new NotImplementedException();
+        }
+        private string LetterTriangle3(string letter, int size, out string result)
+        {
+            throw new NotImplementedException();
+        }
+
+        
+
+        
     }
 }
