@@ -34,15 +34,16 @@ namespace WinForms.UserDefineFunction
         }
         private string LetterTriangle1(string letter, int size)
         {
-            return "";
+            return letter+size.ToString();
         }
         private string LetterTriangle2(string letter, int size = 5)
         {
-            throw new NotImplementedException();
+            return letter + size.ToString();
         }
         private string LetterTriangle3(string letter, int size, out string result)
         {
-            throw new NotImplementedException();
+            result = letter + size.ToString();
+            return result;
         }
 
         
